@@ -1,0 +1,6 @@
+{
+  "name": "METRIC THREADS & CO.",
+  "description": "Contemporary boutique e-commerce storefront presenting minimalist silhouetted ready-to-wear garments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
